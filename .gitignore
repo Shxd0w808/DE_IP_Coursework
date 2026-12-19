@@ -1,0 +1,30 @@
+# Окружение и кэш Python / Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.runtime/
+
+# Датасет и архивы
+BreaKHis_v1/
+BreaKHis_v1.zip
+*.zip
+
+# Тяжёлые артефакты и результаты прогона (генерируются при запуске)
+results_variant5/
+*.npz
+*.pt
+*.pth
+
+# Материалы к защите, методичка и лекции
+речь.*
+chapter16_selfwork.pdf
+лекция/
+*.pdf
+*.docx
+
+# Служебные файлы редактора и ОС
+.vscode/
+.DS_Store
+Thumbs.db
